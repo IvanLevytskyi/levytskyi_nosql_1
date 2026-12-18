@@ -49,7 +49,7 @@
 
 Приклад документа в JSON:
 
-```json
+```javascript
 {
   _id: ObjectId('6b258b3a494fd54a039762d2'),
   track_id: '5SuOikwiRyPMVoIQDJUgSV',
